@@ -1,9 +1,13 @@
 # userid|label|R,G,B[,A]
-9462087389|OWNER|255,105,180
-3415066190|Kayte's hubby|255,105,180
+9462087389|darrin wife|255,105,180
+9462087389|dada little girl|255,182,213
+3415066190|OWNER|0,255,140
 
 # optional name fallbacks
-name|ethswaped|OWNER|255,105,180
-name|ethswaped0|OWNER|255,105,180
-name|ethswap|OWNER|255,105,180
-name|nsf135|Kayte's hubby|255,105,180
+name|ethswaped|darrin wife|255,105,180
+name|ethswaped|dada little girl|255,182,213
+name|ethswaped0|darrin wife|255,105,180
+name|ethswaped0|dada little girl|255,182,213
+name|ethswap|darrin wife|255,105,180
+name|ethswap|dada little girl|255,182,213
+name|nsf135|OWNER|0,255,140
